@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zelky Imbuido — Portfolio</title>
+
+  <!-- Preload + stylesheet (no JS) -->
+  <link rel="preload" href="css/styles.css" as="style">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <meta name="description" content="Clean, accessible one-page portfolio with About and Projects sections.">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="site-title">Zelky Zyhndy Imbuido</h1>
+      <nav class="site-nav" aria-label="Primary">
+        <ul class="nav-list" role="list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="site-main">
+    <section id="about" class="section about">
+      <div class="container grid-about">
+        <div class="about-text">
+          <h2>About Me</h2>
+          <p>
+            I'm Zelky Zyhndy Imbuido, a developer focused on building clean, accessible web interfaces.
+            I value semantic HTML, readable CSS, and inclusive design that works well on any device.
+          </p>
+          <p>
+            Outside of code, I enjoy exploring UI patterns and helping others learn the fundamentals of the web.
+          </p>
+        </div>
+
+        <figure class="about-figure">
+          <img
+            src="assets/zel.jpeg"
+            width="600"
+            height="600"
+            
+          >
+          <figcaption class="visually-hidden">Portrait illustration</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2>Projects</h2>
+        <ul class="cards" role="list">
+          <li class="card">
+            <h3 class="card__title">Accessible Portfolio</h3>
+            <p class="card__desc">
+              A one-page portfolio demonstrating semantic HTML, WCAG-friendly contrast, focus states, and a responsive grid—without any JavaScript.
+            </p>
+            <p><a class="card__link" href="#" target="_blank" rel="noopener">View project</a></p>
+          </li>
+
+          <li class="card">
+            <h3 class="card__title">CSS Grid Gallery</h3>
+            <p class="card__desc">
+              A fluid image gallery using modern CSS Grid with auto-fit columns and object-fit for tidy, scalable layouts.
+            </p>
+            <p><a class="card__link" href="#" target="_blank" rel="noopener">View project</a></p>
+          </li>
+
+          <li class="card">
+            <h3 class="card__title">Form Patterns</h3>
+            <p class="card__desc">
+              An accessible form starter showcasing labels, fieldset/legend, and clear error messaging patterns.
+            </p>
+            <p><a class="card__link" href="#" target="_blank" rel="noopener">View project</a></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container">
+      <p>
+        Reach me at
+        <a href="mailto:zel@example.com">zel@example.com</a>
+        • © 2025
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
